@@ -184,6 +184,13 @@
         "no_active": "Geen aktiewe strome nie",
         "plex_connection_error": "Gaan Plex-verbinding Na"
     },
+    "tracearr": {
+        "no_active": "Geen Aktiewe Strome",
+        "streams": "Uitsendings",
+        "transcodes": "Transkodering",
+        "directplay": "Direkte Speel",
+        "bitrate": "Bistempo"
+    },
     "omada": {
         "connectedAp": "Gekoppelde APs",
         "activeUser": "Aktiewe toestelle",
@@ -282,17 +289,13 @@
         "approved": "Goedgekeur",
         "available": "Beskikbaar"
     },
-    "jellyseerr": {
+    "seerr": {
         "pending": "Afwagtend",
         "approved": "Goedgekeur",
         "available": "Beskikbaar",
+        "completed": "Completed",
+        "processing": "Processing",
         "issues": "Oop Kwessies"
-    },
-    "overseerr": {
-        "pending": "Afwagtend",
-        "processing": "Verwerking",
-        "approved": "Goedgekeur",
-        "available": "Beskikbaar"
     },
     "netalertx": {
         "total": "Totaal",
@@ -1152,11 +1155,11 @@
         "artists": "Kunstenaars"
     },
     "arcane": {
-        "containers": "Containers",
-        "images": "Images",
-        "image_updates": "Image Updates",
-        "images_unused": "Unused",
-        "environment_required": "Environment ID Required"
+        "containers": "Houers",
+        "images": "Beelde",
+        "image_updates": "Beeldopdaterings",
+        "images_unused": "Ongebruik",
+        "environment_required": "Omgewings-ID Vereis"
     },
     "dockhand": {
         "running": "Lopend",

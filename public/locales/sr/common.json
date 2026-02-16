@@ -184,6 +184,13 @@
         "no_active": "Нема активних стримова",
         "plex_connection_error": "Провери везу са Plex-ом"
     },
+    "tracearr": {
+        "no_active": "No Active Streams",
+        "streams": "Streams",
+        "transcodes": "Transcodes",
+        "directplay": "Direct Play",
+        "bitrate": "Bitrate"
+    },
     "omada": {
         "connectedAp": "Повезани АПи",
         "activeUser": "Активни уређаји",
@@ -282,17 +289,13 @@
         "approved": "Одобрено",
         "available": "Доступно"
     },
-    "jellyseerr": {
-        "pending": "На чекању",
-        "approved": "Одобрено",
-        "available": "Доступно",
-        "issues": "Отворених питања"
-    },
-    "overseerr": {
-        "pending": "На чекању",
-        "processing": "Обрада",
-        "approved": "Одобрено",
-        "available": "Доступно"
+    "seerr": {
+        "pending": "Pending",
+        "approved": "Approved",
+        "available": "Available",
+        "completed": "Completed",
+        "processing": "Processing",
+        "issues": "Open Issues"
     },
     "netalertx": {
         "total": "Укупно",

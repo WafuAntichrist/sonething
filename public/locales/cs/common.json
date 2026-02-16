@@ -184,6 +184,13 @@
         "no_active": "No Active Streams",
         "plex_connection_error": "Zkontrolujte připojení Plexu"
     },
+    "tracearr": {
+        "no_active": "No Active Streams",
+        "streams": "Streams",
+        "transcodes": "Transcodes",
+        "directplay": "Direct Play",
+        "bitrate": "Bitrate"
+    },
     "omada": {
         "connectedAp": "Připojené APs",
         "activeUser": "Aktivní zařízení",
@@ -282,17 +289,13 @@
         "approved": "Schváleno",
         "available": "Dostupné"
     },
-    "jellyseerr": {
+    "seerr": {
         "pending": "Pending",
         "approved": "Approved",
         "available": "Available",
+        "completed": "Completed",
+        "processing": "Processing",
         "issues": "Open Issues"
-    },
-    "overseerr": {
-        "pending": "Pending",
-        "processing": "Zpracovávání",
-        "approved": "Approved",
-        "available": "Available"
     },
     "netalertx": {
         "total": "Total",
